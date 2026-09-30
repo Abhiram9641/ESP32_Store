@@ -16,6 +16,14 @@
       "description": "Bruce firmware for ESP32-S3 with ST7735 1.8 inch display. Green tab. 16MB flash + 8MB PSRAM.",
       "size_bytes": 3616784,
       "url": "https://raw.githubusercontent.com/Abhiram9641/ESP32_Store/main/firmwares/Bruce-my-esp32s3-st7735.bin"
+    },
+    {
+      "id": "marauder_launcher_s3",
+      "name": "Marauder (Launcher S3)",
+      "version": "v1.17.0",
+      "description": "ESP32 Marauder v1.17.0 built for the launcher S3 board: ST7735S 160x128, 5-way buttons, WS2812. App-only image for ota_1.",
+      "size_bytes": 1255408,
+      "url": "https://raw.githubusercontent.com/Abhiram9641/ESP32_Store/main/firmwares/Marauder-launcher-s3-v1.17.0.bin"
     }
   ]
 }
